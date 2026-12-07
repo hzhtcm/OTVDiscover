@@ -1,0 +1,18 @@
+{
+ "OTVDiscover": {
+  "name": "爱优腾探索",
+  "description": "爱奇艺、腾讯视频、优酷三站合一的探索数据源，同时把热播榜单注入推荐页，可分别开关；合并原 IqiyiDiscover、TencentVideoDiscover、YoukuDiscover 与 MediaRecommendBridge。",
+  "labels": "探索,推荐,爱奇艺,腾讯视频,优酷,芒果TV",
+  "version": "1.2.1",
+  "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/iqiyi_A.png",
+  "author": "hzhtcm",
+  "level": 1,
+  "system_version": ">=3.0.0",
+  "history": {
+   "v1.0.0": "初始版本：合并爱奇艺/腾讯视频/优酷三个探索数据源，保留识别回传、Cookie自动刷新与历史数据迁移。",
+   "v1.1.0": "合并 MediaRecommendBridge：统一注入爱奇艺/腾讯/优酷/芒果TV推荐源，推荐页开关并入插件配置。",
+   "v1.2.0": "推荐页新增电影分类：爱奇艺/腾讯/优酷/芒果TV电影热播，新增芒果电影榜单接口。",
+   "v1.2.1": "推荐源改为按平台分组排序（同平台电影在前、剧集在后）。"
+  }
+ }
+}
